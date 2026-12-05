@@ -1,0 +1,20 @@
+{
+  "name": "esp_idf_nvs_partition_gen",
+  "package": "esp_idf_nvs_partition_gen",
+  "version": "1.0.0",
+  "title": "مكتبة esp_idf_nvs_partition_gen — مكتبة esp_idf_nvs_partition_gen للغة APL للغة APL",
+  "description": "مكتبة esp_idf_nvs_partition_gen للغة APL. كلمات عربية للغة APL تلف حزمة esp_idf_nvs_partition_gen.",
+  "entry": "esp_idf_nvs_partition_gen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esp_idf_nvs_partition_gen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esp_idf_nvs_partition_gen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esp_idf_nvs_partition_gen"
+}
