@@ -3,7 +3,7 @@
  "package": "esp_idf_nvs_partition_gen",
  "version": "1.0.0",
  "title": "مكتبة esp_idf_nvs_partition_gen للغة APL",
- "description": "مكتبة esp_idf_nvs_partition_gen للغة APL. كلمات عربية للغة APL تلف حزمة esp_idf_nvs_partition_gen.",
+ "description": "توليد أقسام NVS لـ ESP-IDF بأسماء عربية: كتابة المساحات وإنشاء الصفحات.",
  "entry": "esp_idf_nvs_partition_gen_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
